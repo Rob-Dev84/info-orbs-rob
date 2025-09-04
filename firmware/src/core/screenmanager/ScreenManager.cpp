@@ -1,3 +1,4 @@
+//firmaware/src/core/screenmanager/ScreenManager.cpp
 #include "ScreenManager.h"
 #include "Utils.h"
 #include <Arduino.h>
@@ -33,6 +34,7 @@ ScreenManager::ScreenManager(TFT_eSPI &tft) : m_tft(tft) {
     Serial.println("SCREEN_3_CS:" + String(SCREEN_3_CS));
     Serial.println("SCREEN_4_CS:" + String(SCREEN_4_CS));
     Serial.println("SCREEN_5_CS:" + String(SCREEN_5_CS));
+    Serial.println("SCREEN_6_CS:" + String(SCREEN_6_CS));
 }
 
 void ScreenManager::setFont(TTF_Font font) {

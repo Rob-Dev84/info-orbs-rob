@@ -1,3 +1,4 @@
+//firmaware/src/core/screenmanager/ScreenManager.h
 #ifndef SCREENMANAGER_H
 #define SCREENMANAGER_H
 
@@ -8,7 +9,8 @@
 #include <SPI.h>
 #include <TFT_eSPI.h>
 
-#define NUM_SCREENS 5
+// #define NUM_SCREENS 5
+#define NUM_SCREENS 6
 
 #ifndef DEFAULT_FONT
     #define DEFAULT_FONT ROBOTO_REGULAR
@@ -79,7 +81,8 @@ public:
     int16_t drawLegacyChar(uint16_t uniCode, int32_t x, int32_t y, uint8_t font);
 
 private:
-    uint8_t m_screen_cs[5] = {SCREEN_1_CS, SCREEN_2_CS, SCREEN_3_CS, SCREEN_4_CS, SCREEN_5_CS};
+    // uint8_t m_screen_cs[5] = {SCREEN_1_CS, SCREEN_2_CS, SCREEN_3_CS, SCREEN_4_CS, SCREEN_5_CS};
+    uint8_t m_screen_cs[6] = {SCREEN_1_CS, SCREEN_2_CS, SCREEN_3_CS, SCREEN_4_CS, SCREEN_5_CS, SCREEN_6_CS};
     TFT_eSPI &m_tft;
     OpenFontRender m_render;
     TTF_Font m_curFont = TTF_Font::NONE;

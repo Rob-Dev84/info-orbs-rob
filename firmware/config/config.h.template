@@ -85,6 +85,7 @@
 #define SCREEN_3_CS 32
 #define SCREEN_4_CS 25
 #define SCREEN_5_CS 21
+#define SCREEN_6_CS 34
 
 #if INVERTED_ORBS
     #define BUTTON_OK 27

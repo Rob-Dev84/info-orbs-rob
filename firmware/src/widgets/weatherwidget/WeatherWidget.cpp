@@ -43,6 +43,7 @@ void WeatherWidget::setup() {
     configureColors();
 }
 
+//TODO: Here we can manage what to display on 6th screen
 void WeatherWidget::draw(bool force) {
     m_manager.setFont(DEFAULT_FONT);
     m_time->updateTime();
@@ -56,7 +57,16 @@ void WeatherWidget::draw(bool force) {
         weatherText(1);
         drawWeatherIcon(2, model.getCurrentIcon(), 0, 0, 1);
         singleWeatherDeg(3);
+        // threeDayWeather(4);
+
+        // Screen 5 = Highs
+        m_mode = MODE_HIGHS;
         threeDayWeather(4);
+
+        // Screen 6 = Lows (the new screen.. note that it's said 5 and not 6 because this number is an array... from 0 to 5)
+        m_mode = MODE_LOWS;
+        threeDayWeather(5);
+
         model.setChangedStatus(false);
     }
 }
