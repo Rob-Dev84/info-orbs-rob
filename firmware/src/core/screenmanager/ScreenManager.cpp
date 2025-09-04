@@ -1,4 +1,4 @@
-//firmaware/src/core/screenmanager/ScreenManager.cpp
+// firmaware/src/core/screenmanager/ScreenManager.cpp
 #include "ScreenManager.h"
 #include "Utils.h"
 #include <Arduino.h>

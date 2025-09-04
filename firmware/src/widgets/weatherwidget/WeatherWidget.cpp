@@ -43,7 +43,7 @@ void WeatherWidget::setup() {
     configureColors();
 }
 
-//TODO: Here we can manage what to display on 6th screen
+// TODO: Here we can manage what to display on 6th screen
 void WeatherWidget::draw(bool force) {
     m_manager.setFont(DEFAULT_FONT);
     m_time->updateTime();

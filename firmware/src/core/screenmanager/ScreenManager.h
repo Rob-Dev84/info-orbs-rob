@@ -1,4 +1,4 @@
-//firmaware/src/core/screenmanager/ScreenManager.h
+// firmaware/src/core/screenmanager/ScreenManager.h
 #ifndef SCREENMANAGER_H
 #define SCREENMANAGER_H
 
